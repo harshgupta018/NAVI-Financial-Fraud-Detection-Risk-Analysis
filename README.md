@@ -1,6 +1,6 @@
 NAVI | Financial Fraud Detection & Risk Analysis
 
-«📊 Dataset: 10,00,000+ Records»
+«📊 Dataset: 6.36M Records»
 
 An interactive Power BI dashboard for analyzing financial transactions, identifying fraud patterns, and exploring transaction-related risks.
 
